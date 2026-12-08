@@ -4,8 +4,9 @@ Each subfolder under `docs/` is dedicated to one self-contained set of documenta
 
 | Location | Contents | Format |
 | :--- | :--- | :--- |
-| [`cache/`](cache/paws-availble_req_cache.md) | Cache-Aside architecture proposal for `AVAIL_SPECTRUM_REQ` responses — component design, cache key derivation, storage tiers, expiration policy, and the associated log spec. | Markdown |
-| [`logs/`](logs/logging-system-proposal.md) | Application-wide structured logging proposal — JSONL format, mandatory fields, per-level `config/default.json` activation, request correlation. | Markdown |
+| [`cache/`](cache/paws-availble_req_cache.md) | Proposal for caching the BAL's answers to `AVAIL_SPECTRUM_REQ`, `INIT_REQ` and `REGISTRATION_REQ` — lookup within `maxLocationChange`, expiration, behaviour when the BAL is down, configuration, log events and test scenarios. | Markdown |
+| [`ruleset/`](ruleset/README.md) | How the API handles the ruleset, compared with what PAWS requires. | Markdown |
+| [`logs/`](logs/README.md) | The API's logs: where they are today, the structured logging proposal (`pino`, JSONL, request correlation), and an analysis of the syslog format (RFC 5424) with events, severities and a recommendation. | Markdown |
 | [`antena/`](antena/antenna-parameters.md) | Reference for every `params.antenna` variable in `AVAIL_SPECTRUM_REQ` — type, range, validation order, error codes, configuration bounds, and known gaps between spec and implementation. | Markdown |
 | [`integrations/`](integrations/external-integrations.md) | Survey of external services the API consumes — elevation, PostgreSQL, Solana blockchain, propagation module: endpoints, protocols, request/response shapes, known failure modes. | Markdown |
 | [`middleware/`](middleware/README.md) | How the API is integrated with the middleware (BAL) for `AVAIL_SPECTRUM_REQ` — request, response, channel conversion, error mapping, config, mock mode, liveness — plus the pending work. | Markdown |
